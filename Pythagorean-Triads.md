@@ -1,0 +1,1 @@
+New Page for pythag triads
